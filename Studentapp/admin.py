@@ -1,0 +1,13 @@
+from django.contrib import admin
+from .models import Student,College
+
+# Register your models here.
+class StudentAdmin(admin.ModelAdmin):
+    list_display=('name','email','course','college')
+    search_fields=('name','course')
+
+class collegeadmin(admin.ModelAdmin):
+    list_display=('name','location')
+
+admin.site.register(Student,StudentAdmin)
+admin.site.register(College,collegeadmin)

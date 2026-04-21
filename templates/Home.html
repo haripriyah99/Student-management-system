@@ -1,0 +1,98 @@
+
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="container-fluid p-0">
+
+    <!-- 🔷 Hero Section -->
+    <div class="text-center py-5">
+        <h1 class="fw-bold">Welcome to Student Career Portal 🎓</h1>
+        <p class="lead text-muted">
+            Explore top colleges, choose the right courses, and build your future with confidence.
+        </p>
+
+        <a href="" class="btn btn-primary btn-lg mt-3">Get Started</a>
+    </div>
+<!--carousel-->
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+    <!-- 🔘 Indicators -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+    </div>
+
+    <!-- 🖼️ Images -->
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="https://d2w7l1p59qkl0r.cloudfront.net/article/wp-content/uploads/2024/02/17162937/student-portal-dashboard.jpg"
+                 class="d-block w-100 carousel-img">
+            <div class="carousel-caption">
+                <h3>Welcome to Student Portal</h3>
+                <p>Explore colleges and courses easily</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="{% static 'images/Student-Management-System-1024x538.png' %}"
+                 class="d-block w-100 carousel-img">
+            <div class="carousel-caption">
+                <h3>Choose Your Career</h3>
+                <p>Find the best course for your future</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="{% static 'images/images.jpg' %}"
+                 class="d-block w-100 carousel-img">
+            <div class="carousel-caption">
+                <h3>Apply Easily</h3>
+                <p>Simple and fast application process</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ⬅️➡️ Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+
+    <!-- 🔷 Features -->
+    <div class="row text-center mt-5">
+
+        <div class="col-md-4">
+            <div class="card shadow p-4">
+                <h4>🏫 Colleges</h4>
+                <p>Browse different colleges and find the best one for your higher studies.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow p-4">
+                <h4>📚 Courses</h4>
+                <p>Select courses based on your interest and career goals.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow p-4">
+                <h4>⚡ Easy Apply</h4>
+                <p>Apply quickly with a simple and user-friendly system.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

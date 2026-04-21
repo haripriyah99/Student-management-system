@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+{% block content %}
+
+
+<div class="container">
+
+    <!-- 🔷 Heading -->
+    <div class="text-center mb-5">
+        <h1 class="fw-bold">About Us</h1>
+        <p class="text-muted">Learn more about our Student Management System</p>
+    </div>
+
+    <!-- 🔷 Main Section -->
+    <div class="row align-items-center">
+
+        <!-- 📝 Text Content -->
+        <div class="col-lg-6 mb-4">
+            <h3 class="fw-bold">Student Management System</h3>
+
+           <p class="text-muted justify-content"  style="text-align:justify;">
+    The Student Career Portal is a web-based application developed using Django.
+    It helps students explore various colleges and courses for higher studies.
+
+    Users can register, log in, and apply for courses by selecting their preferred
+    college and course. The system provides a simple and efficient way to manage
+    student applications.
+
+    This project demonstrates user authentication, CRUD operations, and dynamic
+    data filtering using AJAX for a better user experience.
+</p>
+
+            <!-- Features -->
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">✔ User Registration & Login</li>
+                <li class="list-group-item">✔ Add, Update, Delete Students</li>
+                <li class="list-group-item">✔ Course Management</li>
+                <li class="list-group-item">✔ Profile Image Upload</li>
+                <li class="list-group-item">✔ Secure Authentication</li>
+            </ul>
+        </div>
+
+        <!-- 🖼️ Image -->
+        <div class="col-lg-6 text-center">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+                 class="img-fluid" style="max-width: 300px;">
+        </div>
+
+    </div>
+
+    <!-- 🔷 Extra Section -->
+    <div class="row mt-5 text-center">
+
+        <div class="col-md-4">
+            <div class="card shadow p-3">
+                <h5>🎯 Our Goal</h5>
+                <p>To simplify student data management using modern web technologies.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow p-3">
+                <h5>⚡ Fast & Efficient</h5>
+                <p>Optimized system for quick data handling and easy access.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow p-3">
+                <h5>🔐 Secure</h5>
+                <p>User authentication ensures that data is protected and private.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
